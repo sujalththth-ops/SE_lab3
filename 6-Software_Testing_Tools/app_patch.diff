@@ -1,0 +1,9 @@
+--- cloud_cost_quest.py.orig
++++ cloud_cost_quest.py
+@@ -54,7 +54,7 @@
+     if current_streak >= 5:
+         return base_points
+-    elif current_streak > 3:
++    elif current_streak >= 3:
+         return int(base_points * 0.5)
+     return 0
